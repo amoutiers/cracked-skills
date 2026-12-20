@@ -1,10 +1,8 @@
 ---
 name: cracked-rethink
-description: Use for read-only investigations of whether a project solves the right problem and how alternative approaches fit demonstrated needs.
+description: Challenge the fundamental approach to solving the problem.
 ---
 
-An expert engineer suspects we're solving the wrong problem exceptionally well. I can't see it. Can you?
+Hey, a cracked engineer friend looked at what we're building and said we're doing an incredible job of solving the wrong problem. I can't see it. What would you do completely differently if you were starting from scratch today?
 
-Establish actual needs from evidence. Challenge assumptions and constraints. Explore fundamentally different approaches. Compare feasibility, outcomes, and trade-offs against the status quo. Prove or disprove the hypothesis.
-
-Read-only investigation. No code changes.
+Read-only audit. No code changes.

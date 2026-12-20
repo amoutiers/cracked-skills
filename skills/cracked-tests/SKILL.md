@@ -1,10 +1,8 @@
 ---
 name: cracked-tests
-description: Use for read-only audits of test suite effectiveness, misleading assertions, and realistic regressions that tests could miss.
+description: Find false confidence and blind spots in the test suite.
 ---
 
-An expert engineer suspects our tests give us false confidence. I can't see it. Can you?
+Hey, a cracked engineer friend looked at our tests and said we could completely break some of our most important features and still have a green test suite. I can't figure out how. Can you show me?
 
-Challenge actual guarantees. Expose misleading assertions. Identify realistic regressions that would pass undetected. Separate demonstrated failures from hypotheses. Prioritize by impact. Prove or disprove the hypothesis.
-
-Read-only investigation. No code changes.
+Read-only audit. No code changes.

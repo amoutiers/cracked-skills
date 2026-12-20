@@ -1,10 +1,8 @@
 ---
 name: cracked-arch
-description: Use for read-only architecture reviews that investigate suspected design deterioration, identify accidental complexity, and assess simplification trade-offs.
+description: Find architectural complexity and opportunities for simplification.
 ---
 
-An expert engineer suspects this codebase is drifting into a big ball of mud. I can't see it. Can you?
+Hey, a cracked engineer friend looked at our project and said it's drifting into a "big ball of mud" and needs serious simplification, but I can't pinpoint where. Can you tear it apart and show me the exact parts that are overcomplicated or poorly structured? Can you help?
 
-Challenge fundamental assumptions. Separate essential from accidental complexity. Locate root causes. Demonstrate consequences. Justify net simplification and trade-offs. Prove or disprove the hypothesis.
-
-Read-only investigation. No code changes.
+Read-only audit. No code changes.

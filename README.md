@@ -1,12 +1,10 @@
 # Cracked Skills
 
-Six read-only skills for coding agents. Five test bold engineering claims against your codebase. The sixth, `cracked-all`, runs all five investigations and helps you decide what to tackle first.
+Six skills for coding agents. Five challenge engineering assumptions. The sixth, `cracked-all`, runs all five as independent read-only audits and ranks the findings.
 
-> An expert engineer suspects a 10x runtime improvement is hiding in this codebase. I can't find it. Can you?
+> Hey, my really cracked engineering friend had a look at what we're doing here and told me there was like a 10x improvement in runtime speed and memory usage. I just can't find it. Can you help?
 
-That’s the premise behind `cracked-perf`. The “cracked” engineer is fictional. The agent starts by profiling the workload. If the suspected bottleneck accounts for only 5% of runtime, even eliminating it entirely would save just 5% of the total time.
-
-The five individual prompts ask the agent to **prove or disprove the hypothesis** and leave the code unchanged. You decide what to change after reviewing the evidence.
+When invoked individually, `cracked-perf` allows isolated experiments that preserve existing behavior. The other skills are read-only.
 
 ## Installation
 
@@ -29,7 +27,7 @@ npx skills add amoutiers/cracked-skills --global
 | [`cracked-all`](skills/cracked-all/SKILL.md) | Across all five reviews, which changes should we tackle first? |
 | [`cracked-arch`](skills/cracked-arch/SKILL.md) | Where does accidental complexity come from? |
 | [`cracked-delete`](skills/cracked-delete/SKILL.md) | What can we remove while preserving behavior and contracts? |
-| [`cracked-perf`](skills/cracked-perf/SKILL.md) | Could we make the whole workload ten times faster? |
+| [`cracked-perf`](skills/cracked-perf/SKILL.md) | Could we run ten times faster and use one tenth of the memory? |
 | [`cracked-rethink`](skills/cracked-rethink/SKILL.md) | Are we solving the right problem? |
 | [`cracked-tests`](skills/cracked-tests/SKILL.md) | Which realistic regressions could pass the tests? |
 
@@ -41,9 +39,7 @@ Install all six skills and use an agent that supports delegation. Give `cracked-
 cracked-all Review the checkout flow from the first payment attempt through order confirmation.
 ```
 
-Each reviewer starts with a fresh context on the same revision. Reviews can run in parallel within available limits, with profiling isolated from competing work.
-
-The coordinating agent checks the evidence, flags disagreements, and ranks recommendations by dependencies, impact, effort, and risk. For example, if one reviewer proposes speeding up a step that another says can be removed, the first question is whether that step is required.
+Each reviewer starts with a fresh context on the same revision. The coordinator challenges the findings, reconciles contradictions and ranks recommendations.
 
 ## Try a single review in Codex
 

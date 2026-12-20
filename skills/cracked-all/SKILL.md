@@ -1,10 +1,10 @@
 ---
 name: cracked-all
-description: Use for a combined read-only review that delegates all five Cracked Skills investigations to independent agents and prioritizes their findings.
+description: Run all five Cracked Skills independently and prioritize findings.
 ---
 
-Run cracked-rethink, cracked-delete, cracked-arch, cracked-tests, cracked-perf on one revision. One fresh agent each. Parallelize within limits. Isolate profiling.
+Run cracked-rethink, cracked-delete, cracked-arch, cracked-tests and cracked-perf on the same revision, each with a fresh independent agent.
 
-Challenge findings. Verify and cite evidence. Preserve uncertainty and dissent. Eliminate redundant or superseded recommendations. Prioritize by dependencies, impact, effort, and risk.
+Challenge their conclusions, reconcile contradictions and tell me what actually matters, in priority order.
 
-Read-only investigation. No code changes.
+Read-only audit for every agent. No code changes.
