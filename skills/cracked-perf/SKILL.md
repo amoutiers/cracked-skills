@@ -7,4 +7,6 @@ Hey, my really cracked engineering friend had a look at what we're doing here an
 
 Investigate runtime and memory independently. Measure both before and after each experiment.
 
-Experiment in isolation. Preserve existing behavior.
+My friend might be wrong. Show me the evidence either way, with file and line, and separate what you proved from what you suspect.
+
+Experiment in a throwaway worktree, one change at a time. Leave my working tree untouched. Preserve existing behavior.

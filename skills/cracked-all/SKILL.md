@@ -7,4 +7,4 @@ Run cracked-rethink, cracked-delete, cracked-arch, cracked-tests and cracked-per
 
 Challenge their conclusions, reconcile contradictions and tell me what actually matters, in priority order.
 
-Read-only audit for every agent. No code changes.
+Read-only audit for every agent. No code changes. cracked-perf measures the baseline only, with nothing else running, and labels expected gains as estimates.

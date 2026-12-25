@@ -4,7 +4,7 @@ Six skills for coding agents. Five challenge engineering assumptions. The sixth,
 
 > Hey, my really cracked engineering friend had a look at what we're doing here and told me there was like a 10x improvement in runtime speed and memory usage. I just can't find it. Can you help?
 
-When invoked individually, `cracked-perf` allows isolated experiments that preserve existing behavior. The other skills are read-only.
+When invoked individually, `cracked-perf` allows experiments in a throwaway worktree that preserve existing behavior. The other skills are read-only.
 
 ## Installation
 
@@ -31,22 +31,24 @@ npx skills add amoutiers/cracked-skills --global
 | [`cracked-rethink`](skills/cracked-rethink/SKILL.md) | Are we solving the right problem? |
 | [`cracked-tests`](skills/cracked-tests/SKILL.md) | Which realistic regressions could pass the tests? |
 
+The examples below use Codex syntax. In Claude Code, replace `$` with `/`.
+
 ## Run all five reviews
 
 Install all six skills and use an agent that supports delegation. Give `cracked-all` a shared scope.
 
 ```text
-cracked-all Review the checkout flow from the first payment attempt through order confirmation.
+$cracked-all Review the checkout flow from the first payment attempt through order confirmation.
 ```
 
-Each reviewer starts with a fresh context on the same revision. The coordinator challenges the findings, reconciles contradictions and ranks recommendations.
+Each reviewer starts with a fresh context on the same revision. `cracked-perf` only measures a baseline here, with nothing else running, so its expected gains are estimates. The coordinator challenges the findings, reconciles contradictions and ranks recommendations.
 
-## Try a single review in Codex
+## Try a single review
 
 Type the skill name followed by a specific workflow, module, or decision. Give the agent a concrete behavior to check.
 
 ```text
-cracked-tests Review the checkout retry tests. If the first payment succeeds
+$cracked-tests Review the checkout retry tests. If the first payment succeeds
 but the response times out, would the tests catch a second charge?
 ```
 
