@@ -8,6 +8,36 @@ When invoked individually, `cracked-perf` allows experiments in a throwaway work
 
 ## Installation
 
+Pick the plugin for your agent, or use the Skills CLI. Avoid installing both in the same agent, or each skill will appear twice.
+
+### Claude Code
+
+```sh
+claude plugin marketplace add amoutiers/cracked-skills
+claude plugin install cracked-skills@cracked-skills
+```
+
+To update, run `claude plugin marketplace update cracked-skills`, then `claude plugin update cracked-skills@cracked-skills`. You can also enable auto-update for the marketplace in `/plugin`.
+
+### Codex
+
+```sh
+codex plugin marketplace add amoutiers/cracked-skills
+codex plugin add cracked-skills@cracked-skills
+```
+
+To update, run `codex plugin marketplace upgrade cracked-skills`, then the `codex plugin add` command again.
+
+### Antigravity
+
+```sh
+agy plugin install https://github.com/amoutiers/cracked-skills
+```
+
+To update, run the same command again.
+
+### Skills CLI
+
 With Node.js and npm installed, run this from the project where you want to use the skills.
 
 ```sh
@@ -31,7 +61,7 @@ npx skills add amoutiers/cracked-skills --global
 | [`cracked-rethink`](skills/cracked-rethink/SKILL.md) | Are we solving the right problem? |
 | [`cracked-tests`](skills/cracked-tests/SKILL.md) | Which realistic regressions could pass the tests? |
 
-The examples below use Codex syntax. In Claude Code, replace `$` with `/`.
+The examples below use Codex syntax with the Skills CLI. In Claude Code, replace `$` with `/`. When installed as a plugin, the skills are prefixed with the plugin name, as in `/cracked-skills:cracked-tests` in Claude Code or `$cracked-skills:cracked-tests` in Codex.
 
 ## Run all five reviews
 

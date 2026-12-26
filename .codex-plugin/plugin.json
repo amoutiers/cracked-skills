@@ -1,0 +1,35 @@
+{
+  "name": "cracked-skills",
+  "version": "0.1.0",
+  "description": "Six skills that put bold engineering claims to the test against your codebase, with evidence either way.",
+  "author": {
+    "name": "Antoine Moutiers",
+    "url": "https://github.com/amoutiers"
+  },
+  "homepage": "https://github.com/amoutiers/cracked-skills",
+  "repository": "https://github.com/amoutiers/cracked-skills",
+  "keywords": [
+    "audit",
+    "architecture",
+    "performance",
+    "testing",
+    "refactoring"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Cracked Skills",
+    "shortDescription": "Test bold engineering claims",
+    "longDescription": "Five skills challenge architecture, dead code, performance, tests and the overall approach. The sixth, cracked-all, runs all five as independent read-only audits and ranks the findings.",
+    "developerName": "Antoine Moutiers",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/amoutiers/cracked-skills",
+    "defaultPrompt": [
+      "Use cracked-all to review this project.",
+      "Use cracked-tests to find regressions our tests would miss.",
+      "Use cracked-perf to look for a 10x improvement."
+    ],
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

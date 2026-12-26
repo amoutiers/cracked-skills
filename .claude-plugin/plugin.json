@@ -1,0 +1,19 @@
+{
+  "name": "cracked-skills",
+  "version": "0.1.0",
+  "description": "Six skills that put bold engineering claims to the test against your codebase, with evidence either way.",
+  "author": {
+    "name": "Antoine Moutiers",
+    "url": "https://github.com/amoutiers"
+  },
+  "homepage": "https://github.com/amoutiers/cracked-skills",
+  "repository": "https://github.com/amoutiers/cracked-skills",
+  "keywords": [
+    "audit",
+    "architecture",
+    "performance",
+    "testing",
+    "refactoring"
+  ],
+  "displayName": "Cracked Skills"
+}

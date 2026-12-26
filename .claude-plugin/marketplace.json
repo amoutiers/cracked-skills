@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cracked-skills",
+  "description": "Six skills that put bold engineering claims to the test against your codebase, with evidence either way.",
+  "owner": {
+    "name": "Antoine Moutiers"
+  },
+  "plugins": [
+    {
+      "name": "cracked-skills",
+      "source": "./",
+      "description": "Six skills that put bold engineering claims to the test against your codebase, with evidence either way.",
+      "category": "productivity"
+    }
+  ]
+}
