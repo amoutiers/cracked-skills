@@ -26,7 +26,7 @@ codex plugin marketplace add amoutiers/cracked-skills
 codex plugin add cracked-skills@cracked-skills
 ```
 
-To update, run `codex plugin marketplace upgrade cracked-skills`, then the `codex plugin add` command again.
+To update, run `codex plugin marketplace upgrade cracked-skills`.
 
 ### Antigravity
 
