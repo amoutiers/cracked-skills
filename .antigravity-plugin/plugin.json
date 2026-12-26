@@ -9,6 +9,7 @@
   },
   "homepage": "https://github.com/amoutiers/cracked-skills",
   "repository": "https://github.com/amoutiers/cracked-skills",
+  "license": "MIT",
   "keywords": [
     "audit",
     "architecture",

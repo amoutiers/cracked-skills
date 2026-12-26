@@ -46,6 +46,6 @@ jobs:
             exit 0
           fi
           git archive --format=zip --output=cracked-skills-codex.zip HEAD \
-            .codex-plugin assets skills README.md
+            .codex-plugin assets skills LICENSE README.md
           gh release create "$TAG" cracked-skills-codex.zip \
             --target "$GITHUB_SHA" --generate-notes

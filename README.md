@@ -83,3 +83,7 @@ but the response times out, would the tests catch a second charge?
 ```
 
 Suppose the test only checks that the order ends up marked as paid. Two charges could still pass that check. The agent should point to the assertion, distinguish a possible failure from a reproduced one, and look for another test that checks the number of charges.
+
+## License
+
+[MIT](LICENSE)
