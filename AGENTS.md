@@ -16,11 +16,11 @@ Users install the plugin or use the Skills CLI, as shown in the README. Edit the
 
 Use lowercase, hyphenated names. Match the YAML `name` to the directory name and write a short `description` that distinguishes the investigation from neighboring skills.
 
-Follow the existing English prompts. Open with a hypothesis, ask for evidence that could support or refute it, and specify what would count as a useful finding. For example, a performance claim needs an end-to-end measurement, while a test gap needs a plausible regression. Tell the agent the hypothesis may be wrong. Keep the closing instruction explicit.
+Follow the existing English prompts. Open with a hypothesis, ask for evidence that could support or refute it, and specify what would count as a useful finding. For example, a performance claim needs an end-to-end measurement, while a test gap needs a regression that leaves the tests green. Tell the agent the hypothesis may be wrong. Keep the closing instruction explicit.
 
 > Read-only audit. No code changes.
 
-`cracked-perf` is the exception. It may experiment in a throwaway worktree, except when `cracked-all` runs it, where it only measures a baseline.
+`cracked-perf` and `cracked-tests` are the exceptions. Both may change code in a throwaway worktree, never in the user's working tree. When `cracked-all` runs `cracked-perf`, it only measures a baseline.
 
 ## Verification
 
