@@ -1,10 +1,10 @@
 # Cracked Skills
 
-Six skills for coding agents. Five challenge engineering assumptions. The sixth, `cracked-all`, runs all five as independent read-only audits and ranks the findings.
+Six skills for coding agents. Five challenge engineering assumptions. The sixth, `cracked-all`, runs all five as independent audits and ranks the findings.
 
 > Hey, my really cracked engineering friend had a look at what we're doing here and told me there was like a 10x improvement in runtime speed and memory usage. I just can't find it. Can you help?
 
-When invoked individually, `cracked-perf` allows experiments in a throwaway worktree that preserve existing behavior. The other skills are read-only.
+No skill changes your working tree. `cracked-tests` breaks code in a throwaway worktree to see whether the tests notice. When invoked individually, `cracked-perf` also experiments in one, while preserving existing behavior. The other skills are read-only.
 
 ## Installation
 
@@ -71,7 +71,7 @@ Install all six skills and use an agent that supports delegation. Give `cracked-
 $cracked-all Review the checkout flow from the first payment attempt through order confirmation.
 ```
 
-Each reviewer starts with a fresh context on the same revision. `cracked-perf` only measures a baseline here, with nothing else running, so its expected gains are estimates. The coordinator challenges the findings, reconciles contradictions and ranks recommendations.
+Each reviewer starts with a fresh context on the same revision. `cracked-perf` runs last and only measures a baseline here, so its expected gains are estimates. The coordinator checks the main findings against the code, challenges them, reconciles contradictions and ranks recommendations.
 
 ## Try a single review
 
@@ -82,7 +82,7 @@ $cracked-tests Review the checkout retry tests. If the first payment succeeds
 but the response times out, would the tests catch a second charge?
 ```
 
-Suppose the test only checks that the order ends up marked as paid. Two charges could still pass that check. The agent should point to the assertion, distinguish a possible failure from a reproduced one, and look for another test that checks the number of charges.
+Suppose the test only checks that the order ends up marked as paid. Two charges could still pass that check. The agent should point to the assertion, look for another test that checks the number of charges, then introduce the second charge in a throwaway worktree and show whether the tests stay green.
 
 ## License
 

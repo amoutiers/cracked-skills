@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "Cracked Skills",
     "shortDescription": "Test bold engineering claims",
-    "longDescription": "Five skills challenge architecture, dead code, performance, tests and the overall approach. The sixth, cracked-all, runs all five as independent read-only audits and ranks the findings.",
+    "longDescription": "Five skills challenge architecture, dead code, performance, tests and the overall approach. The sixth, cracked-all, runs all five as independent audits and ranks the findings.",
     "developerName": "Antoine Moutiers",
     "category": "Productivity",
     "capabilities": [],
